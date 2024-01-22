@@ -57,3 +57,29 @@ Same Nation:
 - When part of the same **Nation** as another city, your city's pressure adds to the other city's influence as if the claims were from the same city.
 - If your city and another city are part of the same **Nation**, your players may never attack each other.
 - Members of cities within the same **Nation** may open and close doors and gates, press buttons, and flip levers in your city.
+## Governments
+Cities may have different types of governments that determine how their leader is chosen and major city decisions are made. 
+- The three available government types are **Monarchy** (default), **Oligarchy**, and **Democracy**.
+- In a **Monarchy**, the leader has unchecked power to make changes to the city or nation. The leader of a monarchy can only be removed in an Overthrow. More info available below in the **Overthrow** section.
+- In an **Oligarchy** or **Democracy**, major decisions most be voted on by the electorate, and regular elections will be held to choose a leader from the electorate. In an **Oligarchy**, the electorate consists of only those citizens with **Roles** that allow them to vote. In a **Democracy**, all city members can vote.
+## Roles
+The leader of a city can create or assign roles to allow other players to help them rule. Roles can give players permission to invite players to a city, kick players from a city, create plots, revoke plots, or vote in an **Oligarchy**.
+- To create a new role, use /CityRole Create [Title]. By default, new roles will have all permissions disabled.
+- To manage permissions for a role, use /CityRole Permissions [Title]. This will send you a list of permissions for the role that you can toggle by clicking.
+- To add a player to a role, use /CityRole Add [Name] [Title].
+- To remove a player from a role, use /CityRole Remove [Name] [Title]
+- To delete a role, use /CityRole Delete [Title]
+## Plots
+Plots can be used to provide additional protection for players within a city, or provide exceptions to city protection. Plots can only be created or revoked by city leaders or players with **Roles** that give them permission to do so.
+- To create a plot, use /CityPlotCreate to enter plot creation mode. In plot creation mode, left click the desired corners of your plot to establish your plot boundaries. Plot boundaries must be located entirely within your city's claimed territory and may not intersect with other plots.
+- There are three types of plots: **Player** (default), **Arena**, and **Open**.
+- **Player** plots are used to provide players with personal space protected from other city members. Only members of a player plot can place, break, or interact with blocks inside that plot. 
+- **Arena** plots are used to create combat arenas inside a city. All players will be allowed to fight inside an arena plot, and players that die inside an arena plot will be respawned with their gear and experience intact on the closest safe spawn location outside the arena plot.
+- **Open** plots make it as if no claim exists within the plot. Can be used for spleef arenas or any other areas where you may want to exclude a claim.
+- Plots can be expanded by using /CityPlotExpand while standing in the plot. This works the same as plot creation mode, but is used to add land to an existing plot instead of creating a new one.
+- You can add players to the whitelist for a plot you own by using /CityPlotWhitelist [Username], or remove players from the whitelist using /CityPlotRemove [Username].
+- You can change the plot type of a plot you own by using /CityPlotManage Type [Choice] or change the display name of your plot using /CityPlotManage Name [Name].
+- Use /CityPlotInfo to view the information of the plot that you are currently standing in.
+- To transfer ownership of a plot to another player,  use /CityPlotTransfer [Username] while standing in that plot.
+- If you have permission to revoke plots from players, you can use /CityPlotRevoke while standing in their plot to forcibly take ownership of that plot.
+- To delete a plot you own, use /CityPlotDelete while standing in that plot.
