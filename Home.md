@@ -18,3 +18,22 @@ The amount of Influence your city has in a chunk determines the level of protect
 - All chunks will lose at least DecayConstant Influence each time Pressure is assessed. If a chunk does not gain any Influence after a configurable length of time, its decay will be boosted by a configurable amount per day.
 - When a chunk runs out of Temporary Influence, Permanent Influence will be deducted instead.
 - If a chunk falls below the total Influence threshold for protection, it will lose that protection.
+- To receive a notification when a chunk you have claimed passes below one of the claim thresholds, use /ChunkMonitor while standing in that chunk.
+# Cities
+Cities are the core of Influence Claims, and allow groups of players to claim land based on Influence.
+## Creating or Joining a City
+- To create a city, use the command /CityCreate [City Name]. Your city name can be as long as you choose and may contain spaces, but keep in mind that you or other players may need to refer to your city by name when using certain commands.
+- To invite players to your city, use /CityInvite [Username]
+- To join a city, use the command /CityAccept to generate a clickable list of your city invites, or use /CityAccept [name] to accept an invite from a specific city.
+## Customizing Your City
+As the leader of the city, you have the ability to customize your city's appearance, titles, government, and more!
+- /CitySet Color [color] - Changes city color to a color code as outlined here (https://htmlcolorcodes.com/minecraft-color-codes/). Use & instead of §. You can choose colors from &1-&9 and &a-&f.
+- /CitySet Motto [motto] - Sets a brief description of your city that is often shown with your city information.
+- /CitySet LeaderTitle [title] - Changes the title shown for the leader of the city.
+- /CitySet CitizenTitle [title] - Changes the title shown for regular citizens of the city.
+- /CitySet Name [name] - Changes the name of the city.
+- /CitySet Leader [leader] - Appoints another player as leader of the city.
+- /CitySet Stance [stance] [other city] - Sets your diplomatic stance towards another city. More info available below under the **City Diplomacy** section.
+- /CitySet Government [government] - Changes your city's government type. More info available below under the **Governments** section.
+- /CitySet Home - Sets your city's home to your current location.
+- /CitySet Tag [tag] - Sets your city's tag, which is shown next to player names or in situations where the full name could be too long. Tags must be 10 characters or less with no spaces.
