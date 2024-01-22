@@ -61,7 +61,7 @@ City leaders can set their Stance towards other cities using /CitySet Stance [st
 Cities may have different types of governments that determine how their leader is chosen and major city decisions are made. 
 - The three available government types are **Monarchy** (default), **Oligarchy**, and **Democracy**.
 - In a **Monarchy**, the leader has unchecked power to make changes to the city or nation. The leader of a monarchy can only be removed in an Overthrow. More info available below in the [Overthrow](https://github.com/tgwallace/InfluenceClaims/wiki#overthrow).
-- In an **Oligarchy** or **Democracy**, major decisions most be voted on by the electorate, and regular elections will be held to choose a leader from the electorate. In an **Oligarchy**, the electorate consists of only those citizens with **Roles** that allow them to vote. In a **Democracy**, all city members can vote.
+- In an **Oligarchy** or **Democracy**, major decisions most be voted on by the electorate, and regular [elections](https://github.com/tgwallace/InfluenceClaims/wiki#elections) will be held to choose a leader from the electorate. In an **Oligarchy**, the electorate consists of only those citizens with **Roles** that allow them to vote. In a **Democracy**, all city members can vote.
 ## Roles
 The leader of a city can create or assign roles to allow other players to help them rule. Roles can give players permission to invite players to a city, kick players from a city, create plots, revoke plots, or vote in an **Oligarchy**.
 - To create a new role, use /CityRole Create [Title]. By default, new roles will have all permissions disabled.
@@ -85,3 +85,31 @@ There are three types of plots: **Player** (default), **Arena**, and **Open**:
 - **Arena** plots are used to create combat arenas inside a city. All players will be allowed to fight inside an arena plot, and players that die inside an arena plot will be respawned with their gear and experience intact on the closest safe spawn location outside the arena plot.
 - **Open** plots make it as if no claim exists within the plot. Can be used for spleef arenas or any other areas where you may want to exclude a claim.
 
+## Elections
+In cities whose government types are Oligarchy or Democracy, elections are held to make major city decisions, and are regularly scheduled to determine the city's leader. When an election is ongoing, all eligible voters will be notified. In Oligarchies, only citizens with roles allowing them to vote may vote. In Democracies, all citizens may vote. To vote, use /CityVote to open an interactive chat message showing voting options and current results. All elections other than Leader elections and Overthrow elections will resolve on server restart when a majority has been achieved or their timer runs out. All ballots are secret, but election results are counted and displayed on the fly.
+
+Issues that require an election are:
+### Choosing a new city leader
+* All members of the electorate are eligible to run for city leader. To nominate a player (or yourself) for leader, use /CityVote Leader [Username].
+* This election ALWAYS runs the full length of the timer and will not resolve early.
+* The player with the most votes at the end of the election will be declared the winner.
+* In the event of a tie, all tied candidates will be put into a runoff election. If the runoff election also ends in a tie, the current leader will retain their title if they are among the tied candidates. Otherwise, the new leader will be chosen from the tied candidates by random draw.
+### Changing the city's government type
+* This election requires a super-majority to change from the current government. The threshold is configurable, but would typically be 2/3rds of eligible voters. If this threshold is not met, the government type will not be changed.
+### Creating a new Nation
+* This election requires a simple majority to found a new nation and can only be called by the current city leader.
+* The nation's government type will be the same as the city's and the nation's first leader will be the city's leader when the election resolves.
+### Joining a Nation or Leaving a Nation
+* The city must receive an invite to a nation prior to calling a vote to join. Only the city leader can call a vote to accept a nation invite or to leave a nation.
+* Joining a Nation requires a simple majority, but leaving requires a super-majority.
+### Special Election
+* Special Elections are a way to attempt to remove a leader from their post before the end of their term. All eligible voters can call a vote to have a Special Election.
+* Special Election calls require a super-majority to succeed. If the vote is successful, a Leader election will immediately begin. If the vote fails, another Special Election may not be called until the end of the leader's term.
+### Overthrow
+* Overthrows are a way to attempt to remove a bad city leader from power. Overthrow votes can be called by any citizen, but may only be called when the city leader has low legitimacy.
+* Leaders lose legitimacy when they are offline for an extended period of time, they kick players out of the city, they attempt to change the government type, they revoke plots, or a special election is called against them.
+* Leaders gain legitimacy over time, or when they defeat a call for a special election, retain power after an overthrow, or win a Leader election.
+* Overthrows are chaotic, and allow all citizens of a city to vote to change their government to whatever type they choose.
+* Overthrows always last for the full timer, and no elections or special elections may begin while an overthrow vote is underway.
+* The success threshold for overthrow votes is a percentage equal to the leader's legitimacy.
+* If an overthrow succeeds, the chosen government type takes over, an interim leader is chosen randomly from the voters for that type, and an election immediately begins to determine the new leader.
