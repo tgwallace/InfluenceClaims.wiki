@@ -1,5 +1,5 @@
 # Overview:
-Influence Claims is a custom claims plugin that protects land based on use. By building, crafting, brewing, enchanting, or smelting inside a chunk, you can generate Influence for your city in that chunk, which provides protection from outside forces. Simply create a city and start playing to begin generating Influence!
+Influence Claims is a custom claims plugin that protects land based on use. By building, crafting, brewing, enchanting, or smelting inside a chunk, you can generate Influence for your city, which provides protection from outside forces in that chunk. Simply create a city and start playing to begin generating Influence!
 # Getting Started:
 - To create a city, use the command /CityCreate [City Name]. Your city name can be as long as you choose and may contain spaces, but keep in mind that you or other players may need to refer to your city by name when using certain commands.
 - To invite players to your city, use /CityInvite [Username]
