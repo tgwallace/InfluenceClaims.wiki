@@ -72,10 +72,12 @@ The leader of a city can create or assign roles to allow other players to help t
 ## Plots
 Plots can be used to provide additional protection for players within a city, or provide exceptions to city protection. Plots can only be created or revoked by city leaders or players with **Roles** that give them permission to do so.
 - To create a plot, use /CityPlotCreate to enter plot creation mode. In plot creation mode, left click the desired corners of your plot to establish your plot boundaries. Plot boundaries must be located entirely within your city's claimed territory and may not intersect with other plots.
-- There are three types of plots: **Player** (default), **Arena**, and **Open**.
+
+There are three types of plots: **Player** (default), **Arena**, and **Open**:
 - **Player** plots are used to provide players with personal space protected from other city members. Only members of a player plot can place, break, or interact with blocks inside that plot. 
 - **Arena** plots are used to create combat arenas inside a city. All players will be allowed to fight inside an arena plot, and players that die inside an arena plot will be respawned with their gear and experience intact on the closest safe spawn location outside the arena plot.
 - **Open** plots make it as if no claim exists within the plot. Can be used for spleef arenas or any other areas where you may want to exclude a claim.
+
 - Plots can be expanded by using /CityPlotExpand while standing in the plot. This works the same as plot creation mode, but is used to add land to an existing plot instead of creating a new one.
 - You can add players to the whitelist for a plot you own by using /CityPlotWhitelist [Username], or remove players from the whitelist using /CityPlotRemove [Username].
 - You can change the plot type of a plot you own by using /CityPlotManage Type [Choice] or change the display name of your plot using /CityPlotManage Name [Name].
