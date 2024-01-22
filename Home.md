@@ -33,8 +33,8 @@ As the leader of the city, you have the ability to customize your city's appeara
 - /CitySet CitizenTitle [title] - Changes the title shown for regular citizens of the city.
 - /CitySet Name [name] - Changes the name of the city.
 - /CitySet Leader [leader] - Appoints another player as leader of the city.
-- /CitySet Stance [stance] [other city] - Sets your diplomatic stance towards another city. More info available below under City Diplomacy
-- /CitySet Government [government] - Changes your city's government type. More info available below under the **Governments** section.
+- /CitySet Stance [stance] [other city] - Sets your diplomatic stance towards another city. More info available below under [City Diplomacy](https://github.com/tgwallace/InfluenceClaims/wiki#city-diplomacy).
+- /CitySet Government [government] - Changes your city's government type. More info available below under [Governments](https://github.com/tgwallace/InfluenceClaims/wiki#governments).
 - /CitySet Home - Sets your city's home to your current location.
 - /CitySet Tag [tag] - Sets your city's tag, which is shown next to player names or in situations where the full name could be too long. Tags must be 10 characters or less with no spaces.
 ## City Diplomacy
@@ -60,7 +60,7 @@ City leaders can set their Stance towards other cities using /CitySet Stance [st
 ## Governments
 Cities may have different types of governments that determine how their leader is chosen and major city decisions are made. 
 - The three available government types are **Monarchy** (default), **Oligarchy**, and **Democracy**.
-- In a **Monarchy**, the leader has unchecked power to make changes to the city or nation. The leader of a monarchy can only be removed in an Overthrow. More info available below in the **Overthrow** section.
+- In a **Monarchy**, the leader has unchecked power to make changes to the city or nation. The leader of a monarchy can only be removed in an Overthrow. More info available below in the [Overthrow](https://github.com/tgwallace/InfluenceClaims/wiki#overthrow).
 - In an **Oligarchy** or **Democracy**, major decisions most be voted on by the electorate, and regular elections will be held to choose a leader from the electorate. In an **Oligarchy**, the electorate consists of only those citizens with **Roles** that allow them to vote. In a **Democracy**, all city members can vote.
 ## Roles
 The leader of a city can create or assign roles to allow other players to help them rule. Roles can give players permission to invite players to a city, kick players from a city, create plots, revoke plots, or vote in an **Oligarchy**.
