@@ -4,7 +4,7 @@ Influence Claims is a custom claims plugin that protects land based on use. By b
 - To create a city, use the command /CityCreate [City Name]. Your city name can be as long as you choose and may contain spaces, but keep in mind that you or other players may need to refer to your city by name when using certain commands.
 - To invite players to your city, use /CityInvite [Username]
 - To join a city, use the command /CityAccept to generate a clickable list of your city invites, or use /CityAccept [name] to accept an invite from a specific city.
-- To begin generating Influence and protecting your land, simply start playing! More information on Influence will be provided in the section below.
+- To begin generating Influence and protecting your land, simply start playing! More information on Influence will be provided under #Influence.
 # Influence
 The amount of Influence your city has in a chunk determines the level of protection that chunk will receive. Influence is gained by playing Minecraft as you normally would: building, crafting, brewing, enchanting, and smelting all provide Influence! There are two types of Influence: **Temporary** and **Permanent**.
 - Temporary Influence is earned by placing blocks, crafting, brewing, enchanting, or smelting inside a chunk. Temporary Influence provides a buffer that protects your chunks, and puts Pressure on neighboring chunks but is depleted more quickly than Permanent Influence.
