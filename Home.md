@@ -4,7 +4,7 @@ Influence Claims is a custom claims plugin that protects land based on use. By b
 - To create a city, use the command /CityCreate [City Name]. Your city name can be as long as you choose and may contain spaces, but keep in mind that you or other players may need to refer to your city by name when using certain commands.
 - To invite players to your city, use /CityInvite [Username]
 - To join a city, use the command /CityAccept to generate a clickable list of your city invites, or use /CityAccept [name] to accept an invite from a specific city.
-- To begin generating Influence and protecting your land, simply start playing! More information on Influence will be provided under #Influence.
+- To begin generating Influence and protecting your land, simply start playing! More information on Influence will be provided under [Influence](https://github.com/tgwallace/InfluenceClaims/wiki#influence).
 # Influence
 The amount of Influence your city has in a chunk determines the level of protection that chunk will receive. Influence is gained by playing Minecraft as you normally would: building, crafting, brewing, enchanting, and smelting all provide Influence! There are two types of Influence: **Temporary** and **Permanent**.
 - Temporary Influence is earned by placing blocks, crafting, brewing, enchanting, or smelting inside a chunk. Temporary Influence provides a buffer that protects your chunks, and puts Pressure on neighboring chunks but is depleted more quickly than Permanent Influence.
@@ -33,7 +33,7 @@ As the leader of the city, you have the ability to customize your city's appeara
 - /CitySet CitizenTitle [title] - Changes the title shown for regular citizens of the city.
 - /CitySet Name [name] - Changes the name of the city.
 - /CitySet Leader [leader] - Appoints another player as leader of the city.
-- /CitySet Stance [stance] [other city] - Sets your diplomatic stance towards another city. More info available below under the **City Diplomacy** section.
+- /CitySet Stance [stance] [other city] - Sets your diplomatic stance towards another city. More info available below under City Diplomacy
 - /CitySet Government [government] - Changes your city's government type. More info available below under the **Governments** section.
 - /CitySet Home - Sets your city's home to your current location.
 - /CitySet Tag [tag] - Sets your city's tag, which is shown next to player names or in situations where the full name could be too long. Tags must be 10 characters or less with no spaces.
