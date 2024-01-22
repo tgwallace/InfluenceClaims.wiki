@@ -37,3 +37,15 @@ As the leader of the city, you have the ability to customize your city's appeara
 - /CitySet Government [government] - Changes your city's government type. More info available below under the **Governments** section.
 - /CitySet Home - Sets your city's home to your current location.
 - /CitySet Tag [tag] - Sets your city's tag, which is shown next to player names or in situations where the full name could be too long. Tags must be 10 characters or less with no spaces.
+## City Diplomacy
+City leaders can set their Stance towards other cities using /CitySet Stance [stance] [other city]. City stances are **always** overridden if cities are members of the same nation.
+- Possible stances are **Neutral** (default), **Friendly**, and **Hostile**:
+- When **neutral **with a city, your city can pressure on the other city's claim until the minimum claim threshold is reached, at which point no further pressure will be generated.
+- **Neutral** players may not attack each other in claimed territory, but can fight in the wilderness.
+- When **friendly **with a city, your city puts no pressure on the other city.
+- If your city and the other city are **both friendly with one another**, your players may never attack each other. 
+- Members of **friendly ** cities may open and close doors and gates, press buttons, and flip levers in your city.
+- When **hostile **with a city, your city's pressure removes influence from the other city, and there is no limit on the amount of pressure that can be assessed.
+- If **either city is hostile towards the other**, players from each city can fight anywhere.
+- When part of the same **nation** as another city, your city's pressure adds to the other city's influence as if the claims were from the same city.
+- If your city and another city are part of the same **nation**, your players may never attack each other.
