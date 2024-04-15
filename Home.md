@@ -19,6 +19,10 @@ The amount of Influence your city has in a chunk determines the level of protect
 - When a chunk runs out of Temporary Influence, Permanent Influence will be deducted instead.
 - If a chunk falls below the total Influence threshold for protection, it will lose that protection.
 - To receive a notification when a chunk you have claimed passes below one of the claim thresholds, use /ChunkMonitor while standing in that chunk.
+### Pressure Beacons
+To use a Pressure Beacon, build a normal pyramid below it and place a chest directly above it. Place valuable items in the chest and they will be converted directly into pressure on adjacent hostile chunks. Beacons with a level 4 pyramid below them will convert an item into pressure every 15 minutes, with each level below that taking twice as long (lvl 3 = 30 minutes, lvl 2 = 60 minutes, lvl 1 = 120 minutes).
+Crafting recipe and setup:
+![Example](https://imgur.com/a/RobgqV6)
 # Cities
 Cities are the core of Influence Claims, and allow groups of players to claim land based on Influence.
 ## Creating or Joining a City
