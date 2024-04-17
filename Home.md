@@ -84,6 +84,8 @@ Plots can be used to provide additional protection for players within a city, or
 - To transfer ownership of a plot to another player,  use /CityPlotTransfer [Username] while standing in that plot.
 - If you have permission to revoke plots from players, you can use /CityPlotRevoke while standing in their plot to forcibly take ownership of that plot.
 - To delete a plot you own, use /CityPlotDelete while standing in that plot.
+- Use /CityPlotManage switch to allow outsiders to switch levers, open doors, and press buttons inside a plot.
+- Use /CityPlot Manage open to allow outsiders to open containers in the plot.
 - You can change the plot type of a plot you own by using /CityPlotManage Type [Choice] or change the display name of your plot using /CityPlotManage Name [Name].
 
 There are three types of plots: **Player** (default), **Arena**, and **Open**:
