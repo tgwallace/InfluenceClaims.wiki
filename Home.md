@@ -14,7 +14,7 @@ The amount of Influence your city has in a chunk determines the level of protect
 - The amount of Influence present in a given chunk can be seen by standing in that chunk and using the command "/CityChunk".
 ## Pressure and Decay
 - Every few hours, Pressure and Decay will be calculated and assessed to all chunks. The timing of this is configurable.
-- The total pressure put out by a chunk is equal to 1/9 of the amount of Temporary Influence that it has. This amount of Temporary Influence is removed from the generating chunk. 8/9ths of this Temporary Influence is divided equally between all neighboring chunks. The remaining 1/9th will harden into Permanent Influence in the chunk.
+- The total pressure put out by a chunk is equal to 1% of its Temporary Influence plus 1% of its Permanent Influence. This amount of Temporary Influence is removed from the generating chunk. 8/9ths of this Temporary Influence and all of the Permanent Influence is divided equally between all neighboring chunks. The remaining 1/9th will harden into Permanent Influence in the chunk.
 - All chunks will lose at least DecayConstant Influence each time Pressure is assessed. If a chunk does not gain any Influence after a configurable length of time, its decay will be boosted by a configurable amount per day.
 - When a chunk runs out of Temporary Influence, Permanent Influence will be deducted instead.
 - If a chunk falls below the total Influence threshold for protection, it will lose that protection.
