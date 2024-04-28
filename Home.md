@@ -20,7 +20,7 @@ The amount of Influence your city has in a chunk determines the level of protect
 - If a chunk falls below the total Influence threshold for protection, it will lose that protection.
 - To receive a notification when a chunk you have claimed passes below one of the claim thresholds, use /ChunkMonitor while standing in that chunk.
 ### Pressure Beacons
-To use a Pressure Beacon, build a normal pyramid below it and place a chest directly above it. Place valuable items in the chest and they will be converted directly into pressure on adjacent hostile chunks. Beacons with a level 4 pyramid below them will convert an item into pressure every 15 minutes, with each level below that taking twice as long (lvl 3 = 30 minutes, lvl 2 = 60 minutes, lvl 1 = 120 minutes).
+To use a Pressure Beacon, build a normal pyramid below it and place a chest directly above it. Place items in the chest and they will be converted directly into pressure on nearby chunks every 15 minutes with a range determined by their pyramid level. A Pressure Beacon with a level 4 pyramid will have a 4 chunk radius, while a level 1 pyramid will have a 1 chunk radius.
 
 Crafting recipe and setup:
 ![Example](https://i.imgur.com/5falw4x.png)
