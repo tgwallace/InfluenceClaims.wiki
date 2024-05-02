@@ -12,6 +12,8 @@ The amount of Influence your city has in a chunk determines the level of protect
 - More valuable blocks and items provide more Influence, so placing a diamond block will provide more Influence than placing a dirt block, and crafting diamond tools will provide more Influence than crafting wooden tools. The value of blocks and items is configurable.
 - Chunks must meet the minimum claim threshold for partial protection and meet the maximum claim threshold for full protection. Partial protection randomly stops blocks from being broken or placed Total Claims / Maximum Claim percent of the time. Minimum and maximum claim thresholds are configurable.
 - The amount of Influence present in a given chunk can be seen by standing in that chunk and using the command "/CityChunk".
+## War Fatigue
+War Fatigue is a modifier that increases the amount of Influence a city loses based on the number of times their citizens have died to enemies. By default, Fatigue increases by 10% for kills by hostiles and 5% for kills by neutrals. Kills inside arena plots or to non-player causes do not cause Fatigue. Fatigue recovers over time, at a rate of 10% per 6 hours.
 ## Pressure and Decay
 - Every few hours, Pressure and Decay will be calculated and assessed to all chunks. The timing of this is configurable.
 - The total pressure put out by a chunk is equal to 1% of its Temporary Influence plus 1% of its Permanent Influence. This amount of Temporary Influence is removed from the generating chunk. 8/9ths of this Temporary Influence and all of the Permanent Influence is divided equally between all neighboring chunks. The remaining 1/9th will harden into Permanent Influence in the chunk.
